@@ -1353,8 +1353,9 @@ function InnerTranslator(props: IInnerTranslatorProps) {
     useEffect(() => {
         const editor = editorRef.current
         if (!editor) return
-        editor.dir = getLangConfig(sourceLang).direction
-    }, [sourceLang, actionStr])
+        // The input can hold any language, so its direction follows the text typed, not the source setting.
+        editor.dir = 'auto'
+    }, [actionStr])
 
     // The result is in the target language, so its panel follows the target direction. Polishing
     // rewrites the text in its own language, so there the panel follows the source direction.
@@ -3079,7 +3080,7 @@ function InnerTranslator(props: IInnerTranslatorProps) {
                                             [styles.error]: !!errorMessage,
                                         })}
                                     >
-                                        <div>{actionStr}</div>
+                                        <div>{t(actionStr)}</div>
                                         {isLoading ? (
                                             <span className={styles.writing} key={'1'} />
                                         ) : errorMessage ? (

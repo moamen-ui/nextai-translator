@@ -279,5 +279,20 @@
     "Model list": "قائمة النماذج",
     "Search or enter a model ID": "ابحث عن معرّف النموذج أو أدخله",
     "Refresh models": "تحديث النماذج",
-    "Use {{model}}": "استخدام {{model}}"
+    "Use {{model}}": "استخدام {{model}}",
+    "Processing...": "جارٍ المعالجة...",
+    "Processed": "تمت المعالجة",
+    "Analyzing...": "جارٍ التحليل...",
+    "Analyzed": "تم التحليل",
+    "Polishing...": "جارٍ تحسين الصياغة...",
+    "Polished": "تم تحسين الصياغة",
+    "Translating...": "جارٍ الترجمة...",
+    "Translated": "تمت الترجمة",
+    "Summarizing...": "جارٍ التلخيص...",
+    "Summarized": "تم التلخيص",
+    "Explaining...": "جارٍ الشرح...",
+    "Explained": "تم الشرح",
+    "Writing...": "جارٍ الكتابة...",
+    "Written": "تمت الكتابة",
+    "Error": "خطأ"
 }

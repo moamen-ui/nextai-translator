@@ -279,5 +279,20 @@
     "Model list": "Model list",
     "Search or enter a model ID": "Search or enter a model ID",
     "Refresh models": "Refresh models",
-    "Use {{model}}": "Use {{model}}"
+    "Use {{model}}": "Use {{model}}",
+    "Processing...": "Processing...",
+    "Processed": "Processed",
+    "Analyzing...": "Analyzing...",
+    "Analyzed": "Analyzed",
+    "Polishing...": "Polishing...",
+    "Polished": "Polished",
+    "Translating...": "Translating...",
+    "Translated": "Translated",
+    "Summarizing...": "Summarizing...",
+    "Summarized": "Summarized",
+    "Explaining...": "Explaining...",
+    "Explained": "Explained",
+    "Writing...": "Writing...",
+    "Written": "Written",
+    "Error": "Error"
 }
